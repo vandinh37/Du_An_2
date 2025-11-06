@@ -1,0 +1,370 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\source\\repos\\DuAn2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|c:\\users\\admin\\source\\repos\\duan2\\duan2\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|solutionrelative:duan2\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|c:\\users\\admin\\source\\repos\\duan2\\duan2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|solutionrelative:duan2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|c:\\users\\admin\\source\\repos\\duan2\\duan2\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|solutionrelative:duan2\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|c:\\users\\admin\\source\\repos\\duan2\\duan2\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|solutionrelative:duan2\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|c:\\users\\admin\\source\\repos\\duan2\\duan2\\views\\products\\details.cshtm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|solutionrelative:duan2\\views\\products\\details.cshtm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|c:\\users\\admin\\source\\repos\\duan2\\duan2\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|solutionrelative:duan2\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|c:\\users\\admin\\source\\repos\\duan2\\duan2\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|solutionrelative:duan2\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|c:\\users\\admin\\source\\repos\\duan2\\duan2\\models\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|solutionrelative:duan2\\models\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|c:\\users\\admin\\source\\repos\\duan2\\duan2\\models\\dtos\\productupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|solutionrelative:duan2\\models\\dtos\\productupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|c:\\users\\admin\\source\\repos\\duan2\\duan2\\models\\dtos\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|solutionrelative:duan2\\models\\dtos\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|c:\\users\\admin\\source\\repos\\duan2\\duan2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|solutionrelative:duan2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|c:\\users\\admin\\source\\repos\\duan2\\duan2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|solutionrelative:duan2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Migrations\\20251106094231_dinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DuAn2\\Migrations\\20251106094231_dinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|c:\\users\\admin\\source\\repos\\duan2\\duan2\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|solutionrelative:duan2\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|c:\\users\\admin\\source\\repos\\duan2\\duan2\\migrations\\20251106093124_hoangvandinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|solutionrelative:duan2\\migrations\\20251106093124_hoangvandinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|c:\\users\\admin\\source\\repos\\duan2\\duan2\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|solutionrelative:duan2\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|c:\\users\\admin\\source\\repos\\duan2\\duan2\\repositories\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|solutionrelative:duan2\\repositories\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|c:\\users\\admin\\source\\repos\\duan2\\duan2\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|solutionrelative:duan2\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|c:\\users\\admin\\source\\repos\\duan2\\duan2\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|solutionrelative:duan2\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|c:\\users\\admin\\source\\repos\\duan2\\duan2\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|solutionrelative:duan2\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|c:\\users\\admin\\source\\repos\\duan2\\duan2\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B2E36B-A209-46D4-99E5-AD52B831D28E}|DuAn2\\DuAn2.csproj|solutionrelative:duan2\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Models\\Dtos\\ProductDto.cs",
+              "RelativeDocumentMoniker": "DuAn2\\Models\\Dtos\\ProductDto.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Models\\Dtos\\ProductDto.cs",
+              "RelativeToolTip": "DuAn2\\Models\\Dtos\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T10:11:52.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtm",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Views\\Products\\Details.cshtm",
+              "RelativeDocumentMoniker": "DuAn2\\Views\\Products\\Details.cshtm",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Views\\Products\\Details.cshtm",
+              "RelativeToolTip": "DuAn2\\Views\\Products\\Details.cshtm",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-06T09:53:31.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Views\\Products\\Delete.cshtml",
+              "RelativeDocumentMoniker": "DuAn2\\Views\\Products\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Views\\Products\\Delete.cshtml",
+              "RelativeToolTip": "DuAn2\\Views\\Products\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T09:53:00.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "DuAn2\\Views\\Products\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "DuAn2\\Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T09:52:38.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "DuAn2\\Views\\Products\\Create.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "DuAn2\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T09:52:05.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "DuAn2\\Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "DuAn2\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T09:51:37.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20251106094231_dinh.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Migrations\\20251106094231_dinh.cs",
+              "RelativeDocumentMoniker": "DuAn2\\Migrations\\20251106094231_dinh.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Migrations\\20251106094231_dinh.cs",
+              "RelativeToolTip": "DuAn2\\Migrations\\20251106094231_dinh.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T09:42:32.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20251106093124_HoangVanDinh.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Migrations\\20251106093124_HoangVanDinh.cs",
+              "RelativeDocumentMoniker": "DuAn2\\Migrations\\20251106093124_HoangVanDinh.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Migrations\\20251106093124_HoangVanDinh.cs",
+              "RelativeToolTip": "DuAn2\\Migrations\\20251106093124_HoangVanDinh.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T09:31:25.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "DuAn2\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "DuAn2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T09:26:48.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Models\\Dtos\\ProductUpdateDto.cs",
+              "RelativeDocumentMoniker": "DuAn2\\Models\\Dtos\\ProductUpdateDto.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Models\\Dtos\\ProductUpdateDto.cs",
+              "RelativeToolTip": "DuAn2\\Models\\Dtos\\ProductUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T09:21:39.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Models\\Dtos\\ProductCreateDto.cs",
+              "RelativeDocumentMoniker": "DuAn2\\Models\\Dtos\\ProductCreateDto.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Models\\Dtos\\ProductCreateDto.cs",
+              "RelativeToolTip": "DuAn2\\Models\\Dtos\\ProductCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T09:20:49.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\appsettings.json",
+              "RelativeDocumentMoniker": "DuAn2\\appsettings.json",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\appsettings.json",
+              "RelativeToolTip": "DuAn2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-06T09:06:06.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "DuAn2\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "DuAn2\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:45:42.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Program.cs",
+              "RelativeDocumentMoniker": "DuAn2\\Program.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Program.cs",
+              "RelativeToolTip": "DuAn2\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAgwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:40:53.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "DuAn2\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "DuAn2\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAQwFcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:40:30.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "DuAn2\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Services\\ProductService.cs",
+              "RelativeToolTip": "DuAn2\\Services\\ProductService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAgwDAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:39:37.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Services\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "DuAn2\\Services\\Interfaces\\IProductService.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Services\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "DuAn2\\Services\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:39:01.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "DuAn2\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "DuAn2\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:37:43.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Repositories\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "DuAn2\\Repositories\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Repositories\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "DuAn2\\Repositories\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:36:39.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DuAn2\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "DuAn2\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:33:36.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "DuAn2\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\DuAn2\\DuAn2\\Models\\Product.cs",
+              "RelativeToolTip": "DuAn2\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:30:30.016Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
